@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUMIÈRE ERP | Atelier Management</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts: Inter & Playfair -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <i data-lucide="pocket" class="logo-icon"></i>
+                <div class="logo-text-group">
+                    <span class="logo-text">LUMIÈRE</span>
+                    <span
+                        style="font-size: 0.6rem; letter-spacing: 4px; display: block; color: var(--clr-accent);">ATELIER</span>
+                </div>
+            </div>
+            <nav class="sidebar-nav">
+                <button class="nav-item active" data-module="dashboard">
+                    <i data-lucide="layout-dashboard"></i> <span>Dashboard</span>
+                </button>
+                <button class="nav-item" data-module="inventory">
+                    <i data-lucide="package"></i> <span>Inventory</span>
+                </button>
+                <button class="nav-item" data-module="production">
+                    <i data-lucide="settings-2"></i> <span>Production</span>
+                </button>
+                <button class="nav-item" data-module="orders">
+                    <i data-lucide="shopping-bag"></i> <span>Orders</span>
+                </button>
+            </nav>
+            <div class="sidebar-footer">
+                <button class="nav-item profile">
+                    <i data-lucide="user"></i> <span>Admin User</span>
+                </button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="top-bar">
+                <div class="search-bar">
+                    <i data-lucide="search"></i>
+                    <input type="text" placeholder="Search data, orders, inventory...">
+                </div>
+                <div class="top-bar-actions">
+                    <button class="icon-btn"><i data-lucide="bell"></i></button>
+                    <button class="icon-btn"><i data-lucide="help-circle"></i></button>
+                </div>
+            </header>
+
+            <section id="module-container" class="module-view">
+                <!-- Dashboard Module (Default) -->
+                <div id="dashboard-view" class="view">
+                    <div class="view-header" style="border-left: 4px solid var(--clr-accent); padding-left: 20px;">
+                        <span
+                            style="font-size: 0.7rem; letter-spacing: 3px; color: var(--clr-accent); text-transform: uppercase;">Atelier
+                            Intelligence</span>
+                        <h1 style="font-size: 2.5rem; margin-top: 5px;">Production Masterpiece</h1>
+                        <p>A panoramic view of your craftsmanship and loom efficiency.</p>
+                    </div>
+
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon purple"><i data-lucide="award"></i></div>
+                            <div class="stat-info">
+                                <span class="label">Yield Quality</span>
+                                <span class="value">98.2%</span>
+                                <span class="change positive">Premium Grade</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon emerald"><i data-lucide="check-circle"></i></div>
+                            <div class="stat-info">
+                                <span class="label">Active Looms</span>
+                                <span class="value">48/50</span>
+                                <span class="change">96% Capacity</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon blue"><i data-lucide="clock"></i></div>
+                            <div class="stat-info">
+                                <span class="label">Pending Orders</span>
+                                <span class="value">24</span>
+                                <span class="change negative">-2 late delivery</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon orange"><i data-lucide="alert-triangle"></i></div>
+                            <div class="stat-info">
+                                <span class="label">Raw Material Alert</span>
+                                <span class="value">3 Items</span>
+                                <span class="change alert">Restock needed</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="content-grid">
+                        <div class="data-card production-tracking">
+                            <h3>Live Production Status</h3>
+                            <div class="table-container">
+                                <table>
+                                    <thead>
+                                        <tr>
+                                            <th>Machine ID</th>
+                                            <th>Material</th>
+                                            <th>Status</th>
+                                            <th>Efficiency</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>LM-01</td>
+                                            <td>Cotton Sateen</td>
+                                            <td><span class="status-tag pulse-green">Active</span></td>
+                                            <td>94%</td>
+                                        </tr>
+                                        <tr>
+                                            <td>LM-02</td>
+                                            <td>Linen Blend</td>
+                                            <td><span class="status-tag pulse-green">Active</span></td>
+                                            <td>91%</td>
+                                        </tr>
+                                        <tr>
+                                            <td>LM-03</td>
+                                            <td>Silk Weave</td>
+                                            <td><span class="status-tag yellow">Maintenance</span></td>
+                                            <td>0%</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                        <div class="data-card inventory-overview">
+                            <h3>Inventory Highlights</h3>
+                            <div class="chart-placeholder">
+                                <!-- Future: Add actual chart logic -->
+                                <div class="bar-chart">
+                                    <div class="bar" style="height: 80%"><span>Yarn</span></div>
+                                    <div class="bar" style="height: 60%"><span>Dyes</span></div>
+                                    <div class="bar" style="height: 40%"><span>Fabric</span></div>
+                                    <div class="bar" style="height: 90%"><span>Finish</span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Other modules will be rendered here dynamically -->
+                <!-- Inventory Module -->
+                <div id="inventory-view" class="view hidden">
+                    <div class="view-header">
+                        <div class="header-flex">
+                            <div>
+                                <h1>Inventory Management</h1>
+                                <p>Track stock levels for raw materials and finished goods.</p>
+                            </div>
+                            <button class="primary-btn"><i data-lucide="plus"></i> Add New Item</button>
+                        </div>
+                    </div>
+
+                    <div class="inventory-tabs">
+                        <button class="tab-btn active">Raw Materials</button>
+                        <button class="tab-btn">Finished Goods</button>
+                        <button class="tab-btn">Chemicals & Dyes</button>
+                    </div>
+
+                    <div class="data-card">
+                        <div class="table-container">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Item Name</th>
+                                        <th>Category</th>
+                                        <th>Stock Level</th>
+                                        <th>Unit</th>
+                                        <th>Warehouse</th>
+                                        <th>Status</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Pure Cotton Yarn (40s)</td>
+                                        <td>Yarn</td>
+                                        <td>1,240</td>
+                                        <td>kg</td>
+                                        <td>WH-North</td>
+                                        <td><span class="status-tag pulse-green">In Stock</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Indigo Dye (Premium)</td>
+                                        <td>Dyes</td>
+                                        <td>45</td>
+                                        <td>ltr</td>
+                                        <td>WH-North</td>
+                                        <td><span class="status-tag yellow">Low Stock</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Polyester Thread</td>
+                                        <td>Yarn</td>
+                                        <td>850</td>
+                                        <td>kg</td>
+                                        <td>WH-South</td>
+                                        <td><span class="status-tag pulse-green">In Stock</span></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Production Module -->
+                <div id="production-view" class="view hidden">
+                    <div class="view-header">
+                        <h1>Production Schedule</h1>
+                        <p>Real-time loom monitoring and weaving schedules.</p>
+                    </div>
+
+                    <div class="loom-grid">
+                        <!-- Loom Cards -->
+                        <div class="loom-card active">
+                            <div class="loom-header">
+                                <span>Loom #101</span>
+                                <span class="tag">Running</span>
+                            </div>
+                            <div class="loom-progress">
+                                <div class="progress-bar" style="width: 75%"></div>
+                            </div>
+                            <div class="loom-details">
+                                <span>Material: Chambray</span>
+                                <span>Target: 500m</span>
+                            </div>
+                        </div>
+                        <div class="loom-card active">
+                            <div class="loom-header">
+                                <span>Loom #102</span>
+                                <span class="tag">Running</span>
+                            </div>
+                            <div class="loom-progress">
+                                <div class="progress-bar" style="width: 40%"></div>
+                            </div>
+                            <div class="loom-details">
+                                <span>Material: Twill</span>
+                                <span>Target: 1000m</span>
+                            </div>
+                        </div>
+                        <div class="loom-card idle">
+                            <div class="loom-header">
+                                <span>Loom #103</span>
+                                <span class="tag">Idle</span>
+                            </div>
+                            <div class="loom-details">
+                                <span>No active job</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="data-card mt-24">
+                        <h3>Weekly Production Schedule</h3>
+                        <div class="table-container">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Day</th>
+                                        <th>Shift A</th>
+                                        <th>Shift B</th>
+                                        <th>Target Output</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Monday</td>
+                                        <td>Denim Weaving</td>
+                                        <td>Cotton Dyeing</td>
+                                        <td>800m</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Tuesday</td>
+                                        <td>Silk Finishing</td>
+                                        <td>Linen Weaving</td>
+                                        <td>650m</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Orders Module -->
+                <div id="orders-view" class="view hidden">
+                    <div class="view-header">
+                        <div class="header-flex">
+                            <div>
+                                <h1>Order Management</h1>
+                                <p>Process and track customer orders from loom to delivery.</p>
+                            </div>
+                            <button class="primary-btn"><i data-lucide="shopping-cart"></i> New Order</button>
+                        </div>
+                    </div>
+
+                    <div class="data-card">
+                        <div class="table-container">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Order ID</th>
+                                        <th>Customer</th>
+                                        <th>Product</th>
+                                        <th>Quantity</th>
+                                        <th>Status</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>#ORD-7721</td>
+                                        <td>Global Textiles Co.</td>
+                                        <td>Organic Cotton Sateen</td>
+                                        <td>5,000m</td>
+                                        <td><span class="status-tag blue">In Production</span></td>
+                                        <td><button class="icon-btn sm"><i data-lucide="eye"></i></button></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#ORD-7722</td>
+                                        <td>Fashion Hub Ltd.</td>
+                                        <td>Linen Flax Blend</td>
+                                        <td>2,400m</td>
+                                        <td><span class="status-tag pulse-green">Shipped</span></td>
+                                        <td><button class="icon-btn sm"><i data-lucide="eye"></i></button></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#ORD-7723</td>
+                                        <td>Vintage Weave</td>
+                                        <td>Silk Broadcloth</td>
+                                        <td>1,200m</td>
+                                        <td><span class="status-tag yellow">Pending</span></td>
+                                        <td><button class="icon-btn sm"><i data-lucide="eye"></i></button></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="app.js"></script>
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
